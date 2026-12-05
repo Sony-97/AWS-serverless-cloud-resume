@@ -4,6 +4,7 @@ A 100% serverless personal resume hosted on AWS with a real-time visitor counter
 
 ## Live Demo
 - **Website:** https://d1alwvg4rdit85.cloudfront.net/
+- **Demo video link :** https://drive.google.com/file/d/1ECJ5lRjhWSmi5-fWoI7D59HeMnouhf_r/view?usp=sharing
 
 ## Architecture
 `User Browser` ➔ `Amazon CloudFront (HTTPS)` ➔ `Amazon S3 (Private Bucket via OAC)`  
