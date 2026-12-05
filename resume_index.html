@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SONY | Cloud Engineering Resume</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background-color: #f3f5f8;
+      color: #1f2937;
+      padding: 30px 16px;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+      overflow: hidden;
+    }
+    header {
+      background: #232f3e;
+      color: #ffffff;
+      padding: 32px 36px;
+      border-bottom: 4px solid #ff9900;
+    }
+    header h1 {
+      font-size: 30px;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+    header .subtitle {
+      color: #ff9900;
+      font-weight: 600;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+    header .contact {
+      font-size: 14px;
+      color: #d1d5db;
+    }
+    main {
+      padding: 32px 36px;
+    }
+    section {
+      margin-bottom: 26px;
+    }
+    h2 {
+      font-size: 15px;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: #232f3e;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+    }
+    .summary {
+      font-size: 15px;
+      color: #4b5563;
+    }
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .skill-tag {
+      background: #eef2ff;
+      color: #1e3a8a;
+      border: 1px solid #c7d2fe;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .item {
+      margin-bottom: 16px;
+    }
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+    .item-title {
+      font-weight: 700;
+      font-size: 16px;
+      color: #111827;
+    }
+    .item-meta {
+      font-size: 13px;
+      color: #6b7280;
+      font-weight: 500;
+    }
+    ul {
+      padding-left: 20px;
+      color: #374151;
+      font-size: 14.5px;
+    }
+    li {
+      margin-bottom: 5px;
+    }
+    footer {
+      background: #f9fafb;
+      border-top: 1px solid #e5e7eb;
+      padding: 18px 36px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 13px;
+      color: #6b7280;
+    }
+    .counter-badge {
+      background: #232f3e;
+      color: #ffffff;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-weight: 600;
+      font-size: 13px;
+    }
+    .counter-badge span {
+      color: #ff9900;
+      font-weight: 700;
+      margin-left: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>SONY</h1>
+      <div class="subtitle">Aspiring Cloud & DevOps Engineer</div>
+      <div class="contact">Email: sony312020@gmail.com &nbsp;|&nbsp; Location: India</div>
+    </header>
+
+    <main>
+      <section>
+        <h2>Summary</h2>
+        <p class="summary">
+          Hands-on cloud enthusiast experienced in designing and deploying serverless web architectures on AWS. Skilled in cloud storage, content delivery, NoSQL databases, and event-driven automation.
+        </p>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+          <span class="skill-tag">Amazon S3</span>
+          <span class="skill-tag">Amazon CloudFront</span>
+          <span class="skill-tag">AWS Lambda (Python)</span>
+          <span class="skill-tag">Amazon DynamoDB</span>
+          <span class="skill-tag">AWS IAM</span>
+          <span class="skill-tag">HTML5 & CSS3</span>
+          <span class="skill-tag">JavaScript (Fetch API)</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Cloud Projects</h2>
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">Serverless Cloud Resume with Live Visitor Counter</span>
+            <span class="item-meta">AWS S3 • CloudFront • Lambda • DynamoDB</span>
+          </div>
+          <ul>
+            <li>Hosted a static personal resume inside a private Amazon S3 bucket secured with Origin Access Control (OAC) and delivered over HTTPS via Amazon CloudFront.</li>
+            <li>Built a serverless Python backend on AWS Lambda exposed through a CORS-enabled Function URL to track real-time page visits.</li>
+            <li>Integrated Amazon DynamoDB to atomically increment and persist visitor counts with zero idle server costs.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Education & Certifications</h2>
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">BCA / GGSIPU</span>
+            <span class="item-meta">2025 – 2029</span>
+          </div>
+          <ul>
+            <li>Relevant Coursework: Cloud Computing, Computer Networks, Operating Systems</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>Hosted 100% Serverless on AWS</div>
+      <div class="counter-badge">Live Views: <span id="view-count">Loading...</span></div>
+    </footer>
+  </div>
+
+  <script>
+    fetch("https://mrylg7b2yi327jmgg5sdaa56v40qyfrv.lambda-url.ap-southeast-2.on.aws/")
+      .then(response => response.json())
+      .then(data => {
+        document.getElementById("view-count").innerText = data.count;
+      })
+      .catch(error => {
+        console.error("Error:", error);
+        document.getElementById("view-count").innerText = "Error";
+      });
+  </script>
+
+</body>
+</html>
