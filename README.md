@@ -1,4 +1,3 @@
-# AWS-serverless-cloud-resume
 # Serverless Cloud Resume with Live Visitor Counter (AWS)
 
 A 100% serverless personal resume hosted on AWS with a real-time visitor counter powered by Lambda and DynamoDB.
