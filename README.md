@@ -3,7 +3,7 @@
 A 100% serverless personal resume hosted on AWS with a real-time visitor counter powered by Lambda and DynamoDB.
 
 ## Live Demo
-- **Website:** https://cloudfront.net
+- **Website:** https://d1alwvg4rdit85.cloudfront.net/
 
 ## Architecture
 `User Browser` ➔ `Amazon CloudFront (HTTPS)` ➔ `Amazon S3 (Private Bucket via OAC)`  
@@ -15,4 +15,4 @@ A 100% serverless personal resume hosted on AWS with a real-time visitor counter
 - **AWS Lambda:** Python serverless backend with CORS enabled.
 - **Amazon DynamoDB:** NoSQL database storing and incrementing live view counts.
 - **AWS IAM:** Least-privilege execution permissions.
--
+
